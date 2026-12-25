@@ -1,0 +1,16 @@
+{
+  "name": "Binova",
+  "short_name": "Binova",
+  "description": "AI waste-collection software that forecasts waste volume by area and day, plans shorter truck routes, and estimates recyclable content at depots from images, so waste authorities and contractors collect more for less fuel and recyclers get auditable material data.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f1f6ef",
+  "theme_color": "#f1f6ef",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

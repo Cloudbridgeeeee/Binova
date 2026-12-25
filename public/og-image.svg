@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <rect width="1200" height="630" fill="#f1f6ef"/>
+  <rect x="770" y="0" width="430" height="630" fill="#1b4332"/>
+  <g transform="translate(80 78) scale(0.9)"><circle cx="24" cy="24" r="16" fill="none" stroke="#1b4332" stroke-width="8" /><circle cx="40" cy="40" r="16" fill="none" stroke="#95d5b2" stroke-width="8" /></g>
+  <text x="152" y="122" font-family="Lexend, Inter, Helvetica, Arial, sans-serif" font-size="38" font-weight="600" fill="#0d1915" letter-spacing="-1">Binova</text>
+  <text x="80" y="300" font-family="Lexend, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1915" letter-spacing="-2">Collect smarter. Waste</text>
+  <text x="80" y="376" font-family="Lexend, Inter, Helvetica, Arial, sans-serif" font-size="64" font-weight="600" fill="#0d1915" letter-spacing="-2">less.</text>
+  <rect x="80" y="422" width="160" height="6" rx="3" fill="#95d5b2"/>
+  <g transform="translate(820 150) scale(3.2)"><circle cx="24" cy="24" r="16" fill="none" stroke="#95d5b2" stroke-width="8" /><circle cx="40" cy="40" r="16" fill="none" stroke="#f1f6ef" stroke-width="8" /></g>
+  <text x="820" y="420" font-family="Lexend, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f1f6ef" fill-opacity=".85">Cleaner cities through</text>
+  <text x="820" y="454" font-family="Lexend, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f1f6ef" fill-opacity=".85">smarter waste</text>
+  <text x="820" y="488" font-family="Lexend, Inter, Helvetica, Arial, sans-serif" font-size="26" fill="#f1f6ef" fill-opacity=".85">collection.</text>
+</svg>
